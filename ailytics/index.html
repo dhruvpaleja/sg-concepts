@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ailytics Gulf web kit (concept)</title>
+<meta name="robots" content="noindex">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#27405d;--teal:#34c1c4;--ink:#111a24;--muted:#52667d;--line:#dce3e8;--soft:#eef3f7;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:Switzer,system-ui,sans-serif;line-height:1.6;font-size:16px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;color:var(--navy);margin:16px 0 12px;letter-spacing:-.02em}
+h2{font-size:26px;color:var(--navy);margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:18px;color:var(--navy);margin:0 0 6px}
+p.lead{font-size:19px;color:var(--muted);max-width:760px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.stat{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:#fff}
+.stat b{display:block;font-size:34px;color:var(--navy);line-height:1}
+.stat b.zero{color:#c2410c}
+.stat span{color:var(--muted);font-size:14px}
+blockquote{margin:18px 0 0;padding:14px 18px;border-left:3px solid var(--teal);background:var(--soft);border-radius:0 var(--r) var(--r) 0;color:var(--navy)}
+blockquote cite{display:block;font-size:13px;color:var(--muted);font-style:normal;margin-top:6px}
+.hero-ar{direction:rtl;font-family:"IBM Plex Sans Arabic",Switzer,sans-serif;border:1px solid var(--line);border-radius:20px;padding:36px 30px;background:linear-gradient(180deg,#fff 0%,var(--soft) 100%);margin-top:18px}
+.hero-ar h4{font-size:clamp(24px,3.6vw,36px);line-height:1.35;color:var(--navy);margin:0 0 10px}
+.hero-ar p{color:var(--muted);font-size:17px;margin:0 0 18px;max-width:640px}
+.btn{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:11px 20px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line);margin-inline-start:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;color:var(--navy)}
+.chip::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-inline-end:6px;vertical-align:middle}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:12px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--navy);font-weight:600;background:var(--soft)}
+td code,p code{font-size:13px;background:var(--soft);padding:1px 5px;border-radius:5px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;background:#fff}
+.card ul{margin:8px 0 0;padding-left:18px}
+pre{background:#0f1b29;color:#d7e3ef;border-radius:var(--r);padding:16px;overflow:auto;font-size:12.5px;line-height:1.5}
+.ok{color:#15803d;font-weight:600}.bad{color:#c2410c;font-weight:600}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px}
+a{color:var(--navy)}
+@media (max-width:600px){.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">Concept for Ailytics · made 5 Dec 2026</span>
+  <h1>The Series A says “the Gulf”. The website doesn’t yet.</h1>
+  <p class="lead">A ready-to-ship kit for an Ailytics Gulf section: an Arabic hero prototype in your type and colours, six page briefs built only from claims already on ailytics.ai, the hreflang setup, and five small fixes I found while checking all 112 URLs in your sitemap.</p>
+</header>
+
+<section>
+  <h2>What I found</h2>
+  <div class="grid">
+    <div class="stat"><b>32</b><span>Japanese pages under <code>/ja-jp</code></span></div>
+    <div class="stat"><b>6</b><span>blog posts written for US buyers (“…in the US”, “US companies”)</span></div>
+    <div class="stat"><b class="zero">0</b><span>pages for the UAE, Saudi Arabia or the Gulf, in English or Arabic</span></div>
+    <div class="stat"><b>48/112</b><span>URLs already ship FAQPage schema, plus an llms.txt. The base is strong.</span></div>
+  </div>
+  <blockquote>“This round expands local teams on the ground in the US, Japan, Australia and the Gulf.”<cite>Lenard Tan, Series A announcement, 26 Oct 2026. The same post lists live deployments in the UAE and Saudi Arabia.</cite></blockquote>
+  <p>Japan and the US each have their own content. The Gulf, the one market named in the round that already has live sites, has nothing a buyer in Riyadh or Dubai can land on, and the site has no Arabic for AI answer engines to quote.</p>
+</section>
+
+<section>
+  <h2>1 · Arabic hero, in your brand</h2>
+  <p>Built in Switzer and IBM Plex Sans Arabic with your navy <code>#27405d</code> and teal <code>#34c1c4</code>, right-to-left, using only claims from your English homepage.</p>
+  <div class="hero-ar" lang="ar">
+    <h4>مراقبة بالفيديو بالذكاء الاصطناعي لمواقع البناء والصناعات الثقيلة</h4>
+    <p>تتصل Ailytics بكاميرات المراقبة الموجودة لديك وتنبّه فرق السلامة فور حدوث مخالفات معدات الوقاية الشخصية، أو دخول المناطق المحظورة، أو الحوادث الوشيكة. التشغيل خلال أقل من أسبوعين، دون استبدال أي كاميرات.</p>
+    <a class="btn" href="#">اطلب عرضًا توضيحيًا</a><a class="btn ghost" href="#">حالات الاستخدام</a>
+    <div class="chips">
+      <span class="chip">أكثر من 400 مشروع في 15 دولة</span>
+      <span class="chip">انخفاض المخالفات بنسبة 60–80%</span>
+      <span class="chip">معالجة على الحافة أو داخل الموقع أو في السحابة</span>
+    </div>
+  </div>
+  <p class="note">Arabic drafted by me as a starting point; it needs a native speaker’s review before going live.</p>
+</section>
+
+<section>
+  <h2>2 · Six Gulf page briefs</h2>
+  <p>Each one maps an industry page you already have to a Gulf market. Titles are kept under 60 characters so Google shows them in full.</p>
+  <table>
+    <tr><th>URL</th><th>Title tag</th><th>Built from</th></tr>
+    <tr><td><code>/gulf</code></td><td>AI CCTV Safety Monitoring in the UAE &amp; Saudi | Ailytics</td><td>Homepage + Series A facts (UAE, Saudi deployments)</td></tr>
+    <tr><td><code>/gulf/construction</code></td><td>AI Construction Site Safety on Existing CCTV | Ailytics</td><td><code>/industries/construction</code>, suspended load, open edge</td></tr>
+    <tr><td><code>/gulf/oil-and-gas</code></td><td>Oil &amp; Gas Smoke, Fire and PPE Detection | Ailytics</td><td><code>/industries/oil-and-gas</code>, fire &amp; smoke use case</td></tr>
+    <tr><td><code>/gulf/ports</code></td><td>AI Port &amp; Quayside Safety Monitoring | Ailytics</td><td><code>/industries/maritime</code>, PaxOcean case</td></tr>
+    <tr><td><code>/gulf/airports</code></td><td>AI Airside &amp; Terminal Video Analytics | Ailytics</td><td><code>/industries/airports</code>, Changi T5 build, Rome FCO</td></tr>
+    <tr><td><code>/gulf/data-centers</code></td><td>AI Perimeter &amp; Smoke Detection for Data Centres | Ailytics</td><td><code>/industries/data-centers</code>, perimeter intrusion</td></tr>
+  </table>
+  <p class="note">Each brief keeps your existing FAQ pattern (8 Q&amp;As as FAQPage JSON-LD) and adds one Gulf-specific question your team answers: data residency, where video is hosted for Gulf sites.</p>
+  <h3 style="margin-top:22px">hreflang for the Arabic pages</h3>
+<pre>&lt;link rel="alternate" hreflang="en" href="https://www.ailytics.ai/gulf" /&gt;
+&lt;link rel="alternate" hreflang="ar" href="https://www.ailytics.ai/ar/gulf" /&gt;
+&lt;link rel="alternate" hreflang="ja" href="https://www.ailytics.ai/ja-jp" /&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://www.ailytics.ai/gulf" /&gt;
+&lt;!-- and &lt;html lang="ar" dir="rtl"&gt; on /ar/* ; add both to sitemap.xml the way /ja-jp is today --&gt;</pre>
+</section>
+
+<section>
+  <h2>3 · Five small fixes from the crawl</h2>
+  <div class="grid">
+    <div class="card"><h3>Homepage cards point to hubs</h3>“Smoke and fire” and “Restricted areas” link to <code>/use-cases</code>, and “Oil and gas”, “Ports and airports”, “Data centers” link to <code>/industries</code>, though each has its own page. Pointing them at the dedicated pages passes homepage authority to the pages that rank.</div>
+    <div class="card"><h3>20 titles over 65 characters</h3>The Series A post is 115 characters and gets cut off in search. Example: <em>“Ailytics Raises US$7.4M Series A Led by Tin Men”</em> (47).</div>
+    <div class="card"><h3>Stray spaces in a title</h3>The Obayashi partnership post’s title has double spaces (“Strategic␣␣Partnership”, “Innovation␣␣through AI␣␣␣|”).</div>
+    <div class="card"><h3>Two different hazard counts</h3>About Us says “4.2+ million total hazards (as per January 2026)”; the Series A post says “more than 5.7 million”. Updating About Us keeps answer engines from quoting the old number.</div>
+    <div class="card"><h3>llms.txt doesn’t mention the Gulf</h3>Your llms.txt is great. One line on UAE and Saudi deployments and the Gulf team would let ChatGPT and Perplexity answer “AI CCTV safety vendors in Saudi Arabia” with Ailytics.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Who made this</h2>
+  <p>I’m Dhruv Paleja, a developer in India (UTC+5:30, 2.5 hours from Singapore). I applied for your remote Web Designer role today. This page is how I work: Claude Code, real HTML and CSS, then SEO and AEO checks.</p>
+  <ul>
+    <li>Built Soul Yatri (soulyatri.com) with coding agents: NestJS API with 157 Prisma models, WhatsApp Business API, crons and an MCP server.</li>
+    <li>5 years of development, 2 years of SEO, 2 years of video editing.</li>
+    <li>Can join immediately. <a href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app</a> · <a href="https://github.com/dhruvpaleja">github.com/dhruvpaleja</a></li>
+  </ul>
+</section>
+
+<footer>Unsolicited concept by Dhruv Paleja, not affiliated with Ailytics. Facts and figures are quoted from ailytics.ai as of 5 Dec 2026. Ailytics is a trademark of its owner.</footer>
+</div>
+</body>
+</html>
